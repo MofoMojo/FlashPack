@@ -25,3 +25,8 @@ Requires the [.NET 8 SDK](https://dotnet.microsoft.com/download/dotnet/8.0) on W
 # Run unit tests
 dotnet test FlashPack.sln
 ```
+
+## License
+
+Licensed under the [MIT No Attribution (MIT-0)](./LICENSE) license.
+
