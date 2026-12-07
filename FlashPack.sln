@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FlashPack.Core", "FlashPack.Core\FlashPack.Core.csproj", "{99509ED0-4E81-4057-92C2-837B6B1BE0FF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FlashPack.App", "FlashPack.App\FlashPack.App.csproj", "{D0778BEF-3C71-476F-A555-33121A6AFAAC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FlashPack.Tests", "FlashPack.Tests\FlashPack.Tests.csproj", "{2CCC78F2-209E-4EE9-8477-8F29FAEB7F5A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{99509ED0-4E81-4057-92C2-837B6B1BE0FF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{99509ED0-4E81-4057-92C2-837B6B1BE0FF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{99509ED0-4E81-4057-92C2-837B6B1BE0FF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{99509ED0-4E81-4057-92C2-837B6B1BE0FF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D0778BEF-3C71-476F-A555-33121A6AFAAC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D0778BEF-3C71-476F-A555-33121A6AFAAC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D0778BEF-3C71-476F-A555-33121A6AFAAC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D0778BEF-3C71-476F-A555-33121A6AFAAC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2CCC78F2-209E-4EE9-8477-8F29FAEB7F5A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2CCC78F2-209E-4EE9-8477-8F29FAEB7F5A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2CCC78F2-209E-4EE9-8477-8F29FAEB7F5A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2CCC78F2-209E-4EE9-8477-8F29FAEB7F5A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
